@@ -494,6 +494,26 @@ const Appointment = () => {
                 )}
               </div>
 
+              {/* PLEASE NOTE */}
+<div className="rounded-2xl border-2 border-red-300 bg-red-50 p-4 text-sm text-gray-800 space-y-3">
+  <p className="font-bold text-red-700 text-base">Please Note:</p>
+
+  <p>
+    Your appointment will be confirmed, and a time slot will be assigned only
+    after we review and confirm your booking request.
+  </p>
+
+  <p className="text-red-700">
+    <strong>For emergencies:</strong> If your pet requires immediate medical
+    attention or urgent consultation, please visit your nearest veterinary
+    clinic or emergency hospital without waiting for an appointment
+    confirmation.
+  </p>
+
+  <p className="font-semibold">Thank you for your understanding!</p>
+</div>
+              
+
               {/* BOOK BUTTON */}
               <button
                 type="submit"
